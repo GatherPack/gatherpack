@@ -21,7 +21,7 @@ class LedgerPayment
   end
 
   def valid?
-    super && gateway.present? && ledger.present? && amount.present? && amount > 0
+    super && gateway.present? && ledger.present? && amount.present? && amount > 0 && remark.present?
   rescue ActiveRecord::RecordNotFound
     false
   end
