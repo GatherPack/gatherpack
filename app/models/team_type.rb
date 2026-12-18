@@ -10,6 +10,6 @@ class TeamType < ApplicationRecord
   end
 
   def self.ransackable_associations(auth_object = nil)
-    ["teams"]
+    [ "teams" ]
   end
 end
